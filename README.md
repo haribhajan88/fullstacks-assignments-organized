@@ -1,23 +1,13 @@
-# Full Stack 3SB Assignments
+# JavaScript practice
 
-This branch contains only this index. Each assignment has its own branch with a question index and run instructions. Classroom submission files are under `gcr-codebase/` on that branch. Assignment numbers are kept as labeled across the different topic sets.
+Submitted assignment files are organized by topic under `javascript-practice/gcr-codebase/`. Each assignment folder has its own question links and run instructions.
 
-| Topic | Assignment branch | Included work |
-| --- | --- | --- |
-| Full-stack development fundamentals | [assignment-01-full-stack-fundamentals](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-01-full-stack-fundamentals) | 1 assignment file |
-| JavaScript fundamentals | [assignment-01-javascript-fundamentals](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-01-javascript-fundamentals) | 10 files (including support files) |
-| HTML fundamentals | [assignment-02-html-fundamentals](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-02-html-fundamentals) | 21 files (including support files) |
-| JavaScript data and logic | [assignment-02-javascript-data-and-logic](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-02-javascript-data-and-logic) | 10 files (including support files) |
-| HTML forms, iframes and encoding | [assignment-03-html-forms-and-embeds](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-03-html-forms-and-embeds) | 24 files (including support files) |
-| JavaScript scope, hoisting and debugging | [assignment-03-javascript-scope-and-debugging](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-03-javascript-scope-and-debugging) | 10 files (including support files) |
-| JavaScript objects, forms and validation | [assignment-04-javascript-objects-and-validation](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-04-javascript-objects-and-validation) | 9 files (including support files) |
-| JavaScript functions, prototypes and inheritance | [assignment-05-javascript-functions-and-prototypes](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-05-javascript-functions-and-prototypes) | 9 files (including support files) |
-| Asynchronous JavaScript and the event loop | [assignment-06-asynchronous-javascript](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-06-asynchronous-javascript) | 10 files (including support files) |
-| JavaScript DOM and events | [assignment-07-dom-and-events](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-07-dom-and-events) | 18 files (including support files) |
-| jQuery interactions | [assignment-09-jquery](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-09-jquery) | 21 files (including support files) |
-| AJAX and JSON Server | [assignment-10-ajax-and-json-server](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-10-ajax-and-json-server) | 21 files (including support files) |
-| Bootstrap page layouts and components | [assignment-10-bootstrap](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-10-bootstrap) | 20 files (including support files) |
-
-## Separate project
-
-[Student Result Management System](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/project-student-result-management-system) is kept on its own branch, separate from the assignments above.
+- [JavaScript fundamentals](javascript-practice/gcr-codebase/javascript-basics/README.md)
+- [JavaScript data and logic](javascript-practice/gcr-codebase/data-and-logic/README.md)
+- [JavaScript scope, hoisting and debugging](javascript-practice/gcr-codebase/scope-and-debugging/README.md)
+- [JavaScript objects, forms and validation](javascript-practice/gcr-codebase/objects-and-validation/README.md)
+- [JavaScript functions, prototypes and inheritance](javascript-practice/gcr-codebase/functions-and-prototypes/README.md)
+- [Asynchronous JavaScript and the event loop](javascript-practice/gcr-codebase/async/README.md)
+- [JavaScript DOM and events](javascript-practice/gcr-codebase/dom-events/README.md)
+- [jQuery interactions](javascript-practice/gcr-codebase/jquery/README.md)
+- [AJAX and JSON Server](javascript-practice/gcr-codebase/json-server-api/README.md)

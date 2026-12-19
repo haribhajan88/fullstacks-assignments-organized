@@ -1,0 +1,16 @@
+{
+  "name": "assignment-10",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "q1": "json-server --watch q01-live-product-search/db.json --port 3001",
+    "q2": "json-server --watch q02-employee-status-dashboard/db.json --port 3002",
+    "q3": "json-server --watch q03-task-manager/db.json --port 3003",
+    "q4": "json-server --watch q04-multi-api-dashboard/db.json --port 3004",
+    "q5": "json-server --watch q05-college-timetable-viewer/db.json --port 3005",
+    "q6": "json-server --watch q06-user-registration/db.json --port 3006"
+  },
+  "devDependencies": {
+    "json-server": "0.17.4"
+  }
+}
