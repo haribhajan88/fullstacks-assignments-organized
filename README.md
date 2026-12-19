@@ -1,20 +1,24 @@
-# Full-Stack Assignments
+# Student Result Management System
 
-Choose an assignment or project branch below.
+React project for the assignment: add, list, edit, delete and view student details. State is managed using useState. Fetch API communicates with JSON Server; there is no useEffect or automatic fetch.
 
-| Branch | Topic |
-| --- | --- |
-| [`assignment-01-full-stack-fundamentals`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-01-full-stack-fundamentals) | Full-stack development fundamentals |
-| [`assignment-01-javascript-fundamentals`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-01-javascript-fundamentals) | JavaScript fundamentals |
-| [`assignment-02-html-fundamentals`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-02-html-fundamentals) | HTML fundamentals |
-| [`assignment-02-javascript-data-and-logic`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-02-javascript-data-and-logic) | JavaScript data and logic |
-| [`assignment-03-html-forms-and-embeds`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-03-html-forms-and-embeds) | HTML forms, iframes and encoding |
-| [`assignment-03-javascript-scope-and-debugging`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-03-javascript-scope-and-debugging) | JavaScript scope, hoisting and debugging |
-| [`assignment-04-javascript-objects-and-validation`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-04-javascript-objects-and-validation) | JavaScript objects, forms and validation |
-| [`assignment-05-javascript-functions-and-prototypes`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-05-javascript-functions-and-prototypes) | JavaScript functions, prototypes and inheritance |
-| [`assignment-06-asynchronous-javascript`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-06-asynchronous-javascript) | Asynchronous JavaScript and the event loop |
-| [`assignment-07-dom-and-events`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-07-dom-and-events) | JavaScript DOM and events |
-| [`assignment-09-jquery`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-09-jquery) | jQuery interactions |
-| [`assignment-10-ajax-and-json-server`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-10-ajax-and-json-server) | AJAX and JSON Server |
-| [`assignment-10-bootstrap`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/assignment-10-bootstrap) | Bootstrap page layouts and components |
-| [`project-student-result-management-system`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/project-student-result-management-system) | Student Result Management System |
+## Requirements
+- Node.js 18 or newer and npm
+
+## Run in VS Code
+1. Extract the ZIP and open the `student-result-app` folder in VS Code.
+2. Open a terminal in this folder and run `npm install`.
+3. Start the database in that terminal: `npm run server`.
+4. Open a second terminal in the same folder and run `npm run dev`.
+5. Open the local URL printed by Vite (usually http://localhost:5173). Keep both terminals running.
+6. Click **Load Students**. Use Add, View, Edit and Delete. After a change, click **Load Students** again as required in the assignment.
+
+The database runs at http://localhost:3001/students. Data is saved in `db.json`; two example students are included. If port 3001 is occupied, free that port before starting the server. Marks are validated from 0 to 100; grade is entered manually.
+
+## Files
+- `src/App.jsx`: application state, actions, and screen selection.
+- `src/components/StudentList.jsx`: records and action buttons.
+- `src/components/StudentForm.jsx`: add/edit form and validation.
+- `src/components/StudentDetails.jsx`: read-only details.
+- `src/services/studentService.js`: GET, POST, PUT and DELETE requests.
+- `db.json`: local JSON Server database.
