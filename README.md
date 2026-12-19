@@ -1,17 +1,13 @@
 # Full Stack 3SB Assignments
 
-`main` contains only this index. Each topic has its own branch, with Classroom assignments grouped in `gcr-codebase/` folders.
+`main` contains only this index. Open the topic branch, then its `gcr-codebase/` folder for the numbered assignments and their question files.
 
-| Topic | Branch | Included work |
+| Topic | Branch | Assignment folders |
 | --- | --- | --- |
 | HTML | [`html-practice`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/html-practice) | Full-stack development fundamentals; HTML fundamentals; HTML forms, iframes and encoding |
-| JavaScript | [`javascript-practice`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/javascript-practice) | JavaScript fundamentals; JavaScript data and logic; JavaScript scope, hoisting and debugging; JavaScript objects, forms and validation; JavaScript functions, prototypes and inheritance; Asynchronous JavaScript and the event loop; JavaScript DOM and events; jQuery interactions; AJAX and JSON Server |
+| JavaScript | [`js-practice`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/js-practice) | JavaScript fundamentals; JavaScript data and logic; JavaScript scope, hoisting and debugging; JavaScript objects, forms and validation; JavaScript functions, prototypes and inheritance; Asynchronous JavaScript and the event loop; JavaScript DOM and events; jQuery interactions; AJAX and JSON Server |
 | Bootstrap | [`bootstrap-practice`](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/bootstrap-practice) | Bootstrap page layouts and components |
 
-No standalone CSS assignment files were present in the source repository. Stylesheets used by the existing assignments remain with those assignments.
+Standalone CSS assignments were not present in the source repository. Existing assignment stylesheets remain with their code.
 
-## Separate project
-
-[Student Result Management System](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/project-student-result-management-system)
-
-The earlier `assignment-*` branches are preserved as backups. Use the topic branches above to browse the organized coursework.
+[Student Result Management System](https://github.com/haribhajan88/fullstacks-assignments-organized/tree/project-student-result-management-system) remains on its separate branch. The earlier `assignment-*` branches and the former `javascript-practice` branch are retained for backup; use the linked topic branches above.
